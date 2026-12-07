@@ -423,3 +423,12 @@ footer:not(.foot) a { color: var(--blue); }
 .other-links a:hover { background: var(--blue); color: #fff; }
 .block:not(.tint) .zones > div { background: var(--mist); }
 .block:not(.tint) .zones li { background: #fff; }
+
+/* Carte « Construction neuve » mise en avant */
+.service-list li.feature { grid-column: 1 / -1; }
+.service-list li.feature a { background: var(--blue); color: #fff; padding: 30px 30px 32px; }
+.service-list li.feature .t { font-size: 26px; }
+.service-list li.feature .d { color: rgba(255, 255, 255, .82); max-width: 52ch; }
+.service-list li.feature b { background: var(--sun); color: var(--deep); }
+.service-list li.feature a::after { background: var(--sun); color: var(--deep); }
+.service-list li.feature a:hover { background: var(--deep); }
