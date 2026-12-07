@@ -3,19 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ABAST UP | Artisans de confiance dans les Alpes-Maritimes et le Var</title>
-<meta name="description" content="Des travaux dans les Alpes-Maritimes ou le Var ? Basés à Vence, nous vous trouvons un artisan sérieux, assuré et disponible, et nous venons avec lui chez vous pour la première visite. Gratuit pour vous.">
-<meta property="og:title" content="ABAST UP | Artisans de confiance dans les Alpes-Maritimes et le Var">
-<meta property="og:description" content="Un artisan sérieux et assuré pour vos travaux dans le 06 et le 83. Gratuit pour vous.">
+<title>ABAST UP | Rénovation et travaux dans les Alpes-Maritimes et le Var</title>
+<meta name="description" content="Rénovation intérieure et extérieure dans les Alpes-Maritimes et le Var : toiture, façade, salle de bain, cuisine, électricité, piscine. Visite sur place et devis gratuit.">
+<meta property="og:title" content="ABAST UP | Rénovation et travaux dans les Alpes-Maritimes et le Var">
+<meta property="og:description" content="Rénovation du sol au toit dans le 06 et le 83. Visite et devis gratuits.">
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "HomeAndConstructionBusiness",
+  "@type": "LocalBusiness",
+  "description": "Mise en relation avec des artisans du bâtiment partenaires pour vos travaux de rénovation dans les Alpes-Maritimes et le Var.",
   "name": "ABAST UP",
+  "url": "https://abastup.fr/",
   "telephone": "+33 6 61 46 87 91",
   "email": "contact@abastup.fr",
   "address": { "@type": "PostalAddress", "addressLocality": "Vence", "postalCode": "06140", "addressCountry": "FR" },
@@ -27,198 +30,218 @@
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
 
-<header class="top">
+<header class="top overlay" id="top">
   <div class="wrap">
-    <a class="brand" href="#">
+    <a class="brand" href="#contenu" aria-label="ABAST UP, retour en haut">
       <span class="brand-name">ABAST UP</span>
-      <span class="brand-place">Vence · 06 et 83</span>
+      <span class="brand-place">Rénovation · 06 et 83</span>
     </a>
     <nav aria-label="Navigation principale">
-      <a href="#fonctionnement">Fonctionnement</a>
       <a href="#travaux">Travaux</a>
+      <a href="#methode">Méthode</a>
+      <a href="#artisans">Engagements</a>
       <a href="#pros">Professionnels</a>
-      <a class="btn btn-primary" href="tel:+33661468791">06 61 46 87 91</a>
+      <a class="btn btn-line" href="#contact">Demander un devis</a>
     </nav>
   </div>
 </header>
 
 <main id="contenu">
 
-  <div class="intro">
-    <div class="wrap">
-      <p class="kicker">Basés à Vence · Alpes-Maritimes et Var</p>
-      <h1>Des travaux à faire&nbsp;? Nous avons <em>le bon artisan</em> pour vous.</h1>
-      <p class="lead">Vous nous décrivez votre projet. Nous choisissons un artisan du secteur que nous connaissons, assuré et disponible, et nous venons avec lui chez vous pour la première visite. Vous recevez son devis, et vous décidez. Pour vous, c'est gratuit.</p>
+  <!-- Ouverture -->
+  <section class="hero" aria-label="Présentation">
+    <div class="hero-media" role="img" aria-label="Terrasse en terre cuite et piscine d'une villa provençale"></div>
+    <div class="wrap hero-inner">
+      <h1>Rénovation intérieure et extérieure, <em>du sol au toit.</em></h1>
+      <p class="lead">Toiture, façade, salle de bain, cuisine, électricité, piscine… Des travaux soignés, réalisés par des artisans partenaires dans les Alpes-Maritimes et le Var, avec une visite sur place et un devis clair.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="#contact">Parler de mon projet</a>
-        <a class="btn btn-ghost" href="#fonctionnement">Comment ça se passe</a>
+        <a class="btn btn-light" href="#contact">Demander un devis gratuit</a>
+        <a class="btn btn-outline-light" href="tel:+33661468791">06 61 46 87 91</a>
       </div>
+    </div>
+    <a class="scroll-hint" href="#qui">Découvrir</a>
+  </section>
+
+  <!-- 01 Qui nous sommes -->
+  <section class="block" id="qui">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="eyebrow"><b>01</b><span>Rénovation</span></p>
+        <p class="statement">Refaire <strong>une salle de bain</strong>, reprendre <strong>une toiture</strong>, rénover <strong>toute une maison</strong>&nbsp;: chaque chantier est confié à des gens de métier et suivi <strong>du devis à la dernière finition</strong>.</p>
+        <p class="body">Maisons, villas, appartements, copropriétés et locaux professionnels, dans les Alpes-Maritimes et le Var. Petits travaux ou rénovation complète, vous avez un seul interlocuteur du premier appel à la fin du chantier. Les travaux sont réalisés par des entreprises partenaires, avec qui vous signez directement.</p>
+        <a class="link-arrow" href="#travaux">Nos savoir-faire</a>
+      </div>
+      <figure class="photo photo-tall reveal delay">
+        <img src="assets/img/facade-volets-900.jpg" width="900" height="1150" loading="lazy" alt="Façade ancienne aux volets verts dans le sud de la France">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Bandeau des métiers -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Maçonnerie</span><i></i><em>Toiture</em><i></i><span>Salle de bain</span><i></i><em>Cuisine</em><i></i><span>Électricité</span><i></i><em>Climatisation</em><i></i><span>Peinture</span><i></i><em>Piscine</em><i></i><span>Jardin</span><i></i><em>Menuiserie</em><i></i>
+      <span>Maçonnerie</span><i></i><em>Toiture</em><i></i><span>Salle de bain</span><i></i><em>Cuisine</em><i></i><span>Électricité</span><i></i><em>Climatisation</em><i></i><span>Peinture</span><i></i><em>Piscine</em><i></i><span>Jardin</span><i></i><em>Menuiserie</em><i></i>
     </div>
   </div>
 
-  <section class="block tint" id="fonctionnement">
-    <div class="wrap cols">
-      <div>
-        <h2>Comment ça se passe</h2>
-        <p class="sub">Pas de plateforme, pas de liste de dix noms à appeler. Une personne qui s'occupe de votre demande, du premier appel jusqu'au devis.</p>
+  <!-- 02 Travaux -->
+  <section class="block" id="travaux">
+    <div class="wrap">
+      <div class="head reveal">
+        <div>
+          <p class="eyebrow"><b>02</b><span>Savoir-faire</span></p>
+          <h2>Du sol au toit</h2>
+        </div>
+        <p class="sub">Tous les corps de métier du bâtiment, de la structure aux finitions, pour l'intérieur comme pour l'extérieur.</p>
+      </div>
+      <div class="services">
+        <figure class="photo sticky reveal">
+          <img src="assets/img/cuisine-renovee-900.jpg" width="900" height="1100" loading="lazy" alt="Cuisine rustique rénovée avec îlot en bois">
+        </figure>
+        <ol class="service-list">
+          <li class="reveal"><a href="#contact"><b>01</b><span class="t">Gros œuvre et structure</span><span class="d">Maçonnerie, terrassement, démolition, béton et dallage, charpente, extension et surélévation.</span></a></li>
+          <li class="reveal"><a href="#contact"><b>02</b><span class="t">Toiture et façade</span><span class="d">Couverture, zinguerie et gouttières, étanchéité, ravalement, démoussage et traitement.</span></a></li>
+          <li class="reveal"><a href="#contact"><b>03</b><span class="t">Aménagement intérieur</span><span class="d">Plâtrerie et cloisons, isolation, menuiserie, portes et fenêtres, carrelage, parquet, peinture.</span></a></li>
+          <li class="reveal"><a href="#contact"><b>04</b><span class="t">Salle de bain et cuisine</span><span class="d">Plomberie, salle de bain clé en main, cuisine, assainissement.</span></a></li>
+          <li class="reveal"><a href="#contact"><b>05</b><span class="t">Électricité et énergie</span><span class="d">Électricité, domotique et alarme, chauffage, climatisation, pompe à chaleur, poêles et conduits, panneaux solaires, VMC.</span></a></li>
+          <li class="reveal"><a href="#contact"><b>06</b><span class="t">Extérieur</span><span class="d">Piscine, terrasse, jardin et paysagisme, élagage, portails et clôtures, volets et stores, serrurerie.</span></a></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Fonctionnement -->
+  <section class="block tint" id="methode">
+    <div class="wrap method">
+      <div class="method-head reveal">
+        <p class="eyebrow"><b>03</b><span>Méthode</span></p>
+        <h2>Votre chantier, étape par étape</h2>
+        <p class="sub">Vous savez toujours où en sont vos travaux, et ce qui vient ensuite.</p>
+        <figure class="photo reveal delay">
+          <img src="assets/img/plans-chantier-800.jpg" width="800" height="620" loading="lazy" alt="Plans de rénovation étudiés sur une table">
+        </figure>
       </div>
       <ol class="steps">
-        <li>
-          <h3>Vous nous appelez ou vous nous écrivez</h3>
-          <p>Dites-nous ce que vous voulez faire, où, et pour quand. Quelques photos nous aident beaucoup.</p>
-        </li>
-        <li>
-          <h3>Nous choisissons l'artisan</h3>
-          <p>Celui qui fait exactement ce métier, qui travaille près de chez vous et qui a de la place en ce moment.</p>
-        </li>
-        <li>
-          <h3>Nous venons avec lui chez vous</h3>
-          <p>Pour la première visite, nous sommes là pour vous le présenter et écouter votre projet avec lui. Il vous remet ensuite son devis.</p>
-        </li>
-        <li>
-          <h3>Vous décidez</h3>
-          <p>Le devis vous convient, vous signez directement avec l'artisan. Sinon, vous ne nous devez rien. Et si quelque chose coince pendant le chantier, vous savez qui appeler.</p>
-        </li>
+        <li class="reveal"><small>Étape 1</small><h3>Votre projet</h3><p>Vous nous décrivez les travaux, la commune et vos délais. Deux ou trois photos nous aident beaucoup.</p></li>
+        <li class="reveal delay"><small>Étape 2</small><h3>La visite sur place</h3><p>Nous venons voir le chantier avec le professionnel du métier concerné&nbsp;: état des lieux, mesures, contraintes, vos envies.</p></li>
+        <li class="reveal"><small>Étape 3</small><h3>Le devis détaillé</h3><p>Un devis clair, poste par poste, avec les matériaux, le prix et le délai. Gratuit et sans engagement.</p></li>
+        <li class="reveal delay"><small>Étape 4</small><h3>Les travaux</h3><p>L'artisan réalise les travaux selon son devis, signé directement avec vous. Pendant toute la durée du chantier, vous savez qui appeler.</p></li>
       </ol>
     </div>
   </section>
 
-  <section class="block" id="travaux">
-    <div class="wrap">
-      <h2>Tous vos travaux, dans le 06 et le 83</h2>
-      <p class="sub">Nous intervenons partout dans les Alpes-Maritimes et dans le Var, pour les particuliers, les copropriétés et les locaux professionnels. Petit dépannage ou rénovation complète, du sol au toit&nbsp;:</p>
-      <div class="lists trades">
-        <div>
-          <h3>Gros œuvre et structure</h3>
-          <ul>
-            <li>Maçonnerie</li>
-            <li>Terrassement</li>
-            <li>Démolition</li>
-            <li>Béton et dallage</li>
-            <li>Charpente</li>
-            <li>Extension et surélévation</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Toiture et façade</h3>
-          <ul>
-            <li>Couverture et toiture</li>
-            <li>Zinguerie et gouttières</li>
-            <li>Étanchéité</li>
-            <li>Façade et ravalement</li>
-            <li>Démoussage et traitement</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Aménagement intérieur</h3>
-          <ul>
-            <li>Plâtrerie et cloisons</li>
-            <li>Isolation</li>
-            <li>Menuiserie</li>
-            <li>Portes et fenêtres</li>
-            <li>Carrelage et faïence</li>
-            <li>Parquet et sols</li>
-            <li>Peinture et revêtements</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Salle de bain et cuisine</h3>
-          <ul>
-            <li>Plomberie</li>
-            <li>Salle de bain</li>
-            <li>Cuisine</li>
-            <li>Assainissement</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Électricité et énergie</h3>
-          <ul>
-            <li>Électricité</li>
-            <li>Domotique et alarme</li>
-            <li>Chauffage</li>
-            <li>Climatisation</li>
-            <li>Pompe à chaleur</li>
-            <li>Poêles, inserts et conduits</li>
-            <li>Panneaux solaires</li>
-            <li>Ventilation (VMC)</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Extérieur</h3>
-          <ul>
-            <li>Piscine</li>
-            <li>Terrasse</li>
-            <li>Jardin et paysagisme</li>
-            <li>Élagage</li>
-            <li>Portails et clôtures</li>
-            <li>Volets et stores</li>
-            <li>Serrurerie et métallerie</li>
-          </ul>
-        </div>
-      </div>
+  <!-- Bandeau photo -->
+  <section class="band" aria-label="Notre secteur">
+    <div class="band-media" role="img" aria-label="Village perché au bord de la Méditerranée"></div>
+    <div class="wrap band-inner reveal">
+      <p>De Menton à Toulon, <em>vos travaux entre de bonnes mains.</em></p>
     </div>
   </section>
 
-  <section class="block tint">
-    <div class="wrap cols">
-      <div>
-        <h2>Les artisans avec qui nous travaillons</h2>
-        <p class="sub">Nous les rencontrons avant de vous les présenter. Avec chacun, nous vérifions&nbsp;:</p>
+  <!-- 04 Les artisans -->
+  <section class="block dark" id="artisans">
+    <div class="wrap">
+      <div class="head reveal">
+        <div>
+          <p class="eyebrow light"><b>04</b><span>Nos engagements</span></p>
+          <h2>Un travail bien fait</h2>
+        </div>
+        <p class="sub">Sur chaque chantier, les mêmes exigences, que ce soit pour changer une fenêtre ou rénover une villa entière.</p>
       </div>
-      <ul class="checks">
-        <li><strong>Une vraie entreprise</strong><span>Immatriculée, en activité, sans procédure en cours.</span></li>
-        <li><strong>Les assurances</strong><span>Responsabilité civile et garantie décennale à jour, pour les travaux qui l'exigent. Les certifications comme RGE quand elles comptent.</span></li>
-        <li><strong>Le travail déjà fait</strong><span>Les avis de leurs clients et des photos de leurs chantiers.</span></li>
-        <li><strong>Le sérieux</strong><span>Un artisan qui ne rappelle pas ou qui bâcle ne travaille plus avec nous.</span></li>
+      <ul class="cards">
+        <li class="reveal"><figure><img src="assets/img/artisan-mesure-600.jpg" width="600" height="760" loading="lazy" alt="Artisan mesurant une planche au mètre ruban"></figure><small>i.</small><h3>Des gens de métier</h3><p>Chaque corps de métier par un spécialiste&nbsp;: couvreur, maçon, plombier, électricien, carreleur…</p></li>
+        <li class="reveal delay"><figure><img src="assets/img/pose-faience-600.jpg" width="600" height="760" loading="lazy" alt="Artisan posant de la faïence sur un mur"></figure><small>ii.</small><h3>Des travaux assurés</h3><p>Responsabilité civile et décennale à jour quand les travaux l'exigent, et RGE quand c'est utile.</p></li>
+        <li class="reveal"><figure><img src="assets/img/peinture-rouleau-600.jpg" width="600" height="760" loading="lazy" alt="Mur repeint au rouleau"></figure><small>iii.</small><h3>Des finitions soignées</h3><p>Nous travaillons avec des artisans reconnus pour la qualité de leurs finitions et qui rendent un chantier propre.</p></li>
+        <li class="reveal delay"><figure><img src="assets/img/macon-briques-600.jpg" width="600" height="760" loading="lazy" alt="Maçon posant des briques"></figure><small>iv.</small><h3>Des délais clairs</h3><p>Une date de démarrage annoncée dès le devis, et des nouvelles régulières du chantier.</p></li>
       </ul>
     </div>
   </section>
 
-  <section class="block">
-    <div class="wrap cols">
-      <div>
-        <h2>Pourquoi j'ai monté ABAST UP</h2>
+  <!-- 05 Le mot de Tom -->
+  <section class="block quote">
+    <div class="wrap narrow reveal">
+      <p class="eyebrow center"><b>05</b><span>Notre philosophie</span></p>
+      <blockquote>«&nbsp;Un chantier réussi, c'est un devis clair, une date tenue et des finitions dont on est fier. Le reste, c'est de l'écoute.&nbsp;»</blockquote>
+      <p class="sign"><strong>Tom Merlot</strong>, fondateur d'ABAST UP</p>
+    </div>
+  </section>
+
+  <!-- 06 Professionnels -->
+  <section class="block tint" id="pros">
+    <div class="wrap split pros">
+      <div class="collage reveal">
+        <figure class="photo a"><img src="assets/img/toits-tuiles-800.jpg" width="800" height="1000" loading="lazy" alt="Toits en tuiles de terre cuite vus d'en haut"></figure>
+        <figure class="photo b"><img src="assets/img/salle-de-bain-600.jpg" width="600" height="600" loading="lazy" alt="Salle de bain rénovée avec baignoire"></figure>
       </div>
-      <div>
-        <p class="word">«&nbsp;Autour de moi, tout le monde a la même histoire&nbsp;: trois devis demandés, un seul qui arrive, et un artisan qu'on ne revoit jamais. Je connais de bons artisans dans le coin, alors j'ai décidé de faire le lien.&nbsp;»</p>
-        <p class="sign"><strong>Tom Merlot</strong>, fondateur d'ABAST UP, à Vence</p>
+      <div class="reveal delay">
+        <p class="eyebrow"><b>06</b><span>Professionnels</span></p>
+        <h2>Agences, syndics, gestionnaires et artisans</h2>
+        <p class="sub">Entretien, remise en état ou rénovation pour vos clients et vos copropriétés&nbsp;: un seul numéro pour tous les travaux.</p>
+        <ol class="roman">
+          <li><small>i.</small><div><h3>Agences immobilières</h3><p>Une estimation des travaux avant une vente, et un devis pour vos acheteurs.</p></div></li>
+          <li><small>ii.</small><div><h3>Syndics et copropriétés</h3><p>Fuites, façades, parties communes&nbsp;: le bon corps de métier, rapidement.</p></div></li>
+          <li><small>iii.</small><div><h3>Gestionnaires de biens et conciergeries</h3><p>Entretien et remise en état entre deux locations, sans chercher.</p></div></li>
+          <li><small>iv.</small><div><h3>Artisans</h3><p>Sérieux, assuré, avec de la place dans votre planning&nbsp;? Rejoignez le réseau dans le 06 et le 83.</p></div></li>
+        </ol>
+        <div class="actions">
+          <a class="btn btn-dark" href="mailto:contact@abastup.fr?subject=Demande%20professionnelle">Nous écrire</a>
+          <a class="btn btn-line" href="mailto:contact@abastup.fr?subject=Rejoindre%20le%20r%C3%A9seau%20ABAST%20UP">Rejoindre le réseau</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="block tint pros" id="pros">
-    <div class="wrap cols">
-      <div>
-        <h2>Vous êtes un professionnel&nbsp;?</h2>
-      </div>
-      <div>
-        <p><strong>Agence immobilière, syndic, gestionnaire de biens&nbsp;:</strong> vous avez des travaux à faire faire pour vos clients ou vos copropriétés, une estimation à donner avant une vente&nbsp;? Nous vous trouvons l'artisan, et vous n'avez qu'un seul numéro à retenir.</p>
-        <p><strong>Artisan&nbsp;:</strong> vous êtes sérieux, assuré, et vous avez de la place dans votre planning&nbsp;? Nous cherchons des artisans dans le 06 et le 83 pour rejoindre le réseau. <a href="#contact">Écrivez-nous</a>.</p>
-      </div>
-    </div>
-  </section>
-
+  <!-- 07 Contact -->
   <section class="block contact" id="contact">
     <div class="wrap">
-      <h2>Parlons de votre projet</h2>
-      <p class="sub">Du lundi au samedi, de 8 h à 19 h. Si nous ne décrochons pas, nous vous rappelons dans la journée.</p>
-      <div class="ways">
-        <a class="way" href="tel:+33661468791"><small>Par téléphone</small><b>06 61 46 87 91</b></a>
-        <a class="way" href="https://wa.me/33661468791"><small>Par WhatsApp, avec vos photos</small><b>Écrire sur WhatsApp</b></a>
-        <a class="way" href="mailto:contact@abastup.fr?subject=Mon%20projet%20de%20travaux"><small>Par e-mail</small><b>contact@abastup.fr</b></a>
+      <div class="reveal">
+        <p class="eyebrow light"><b>07</b><span>Contact</span></p>
+        <h2>Parlons de vos travaux</h2>
+        <p class="sub">Dites-nous la commune, le type de travaux et, si possible, envoyez deux ou trois photos. C'est gratuit et sans engagement.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="tel:+33661468791">Appeler le 06 61 46 87 91</a>
+          <a class="btn btn-outline-light" href="https://wa.me/33661468791">Écrire sur WhatsApp</a>
+        </div>
       </div>
-      <p class="hint">Pour aller plus vite, dites-nous la commune, le type de travaux et, si possible, envoyez deux ou trois photos.</p>
+      <dl class="infos reveal delay">
+        <div><dt>Téléphone</dt><dd><a href="tel:+33661468791">06 61 46 87 91</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:contact@abastup.fr?subject=Mon%20projet%20de%20travaux">contact@abastup.fr</a></dd></div>
+        <div><dt>Horaires</dt><dd>Du lundi au samedi, 8 h - 19 h</dd></div>
+        <div><dt>Secteur</dt><dd>Alpes-Maritimes et Var</dd></div>
+      </dl>
     </div>
   </section>
 
 </main>
 
-<footer>
+<footer class="foot">
   <div class="wrap">
-    <span>ABAST UP · Tom Merlot, entrepreneur individuel · Vence (06)</span>
+    <span class="brand-name">ABAST UP</span>
+    <span>Tom Merlot, entrepreneur individuel · Vence (06)</span>
     <span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a></span>
   </div>
 </footer>
 
+<script>
+(function () {
+  var top = document.getElementById('top');
+  function onScroll() { top.classList.toggle('scrolled', window.scrollY > 40); }
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
 </body>
 </html>
