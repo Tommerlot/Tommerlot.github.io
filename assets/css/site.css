@@ -373,3 +373,53 @@ footer:not(.foot) a { color: var(--blue); }
       linear-gradient(150deg, var(--blue), var(--deep) 70%);
   }
 }
+
+/* ---------- Pages « travaux » ---------- */
+.page-hero { margin: 12px; border-radius: var(--radius); background: var(--mist); padding: clamp(56px, 8vw, 110px) 0 clamp(48px, 7vw, 90px); }
+.page-hero h1 { font-size: clamp(40px, 6vw, 80px); line-height: 1; letter-spacing: -.045em; max-width: 16ch; }
+.page-hero h1 em { color: var(--blue); background: linear-gradient(transparent 64%, rgba(246, 183, 60, .55) 64%); }
+.page-hero .lead { font-size: clamp(17px, 1.5vw, 20px); color: var(--ink-2); max-width: 56ch; margin: 24px 0 32px; }
+.crumbs { font-size: 14px; color: var(--muted); margin-bottom: 26px; }
+.crumbs a { color: var(--blue); font-weight: 600; text-decoration: none; }
+.crumbs span { margin: 0 6px; }
+.btn-ghost { color: var(--blue); border-color: var(--blue); }
+.btn-ghost:hover { background: var(--blue); color: #fff; }
+.detail { align-items: start; }
+.detail h2 { margin-bottom: 28px; }
+.detail-photo { aspect-ratio: 4 / 5; position: sticky; top: 100px; }
+@media (max-width: 860px) { .detail-photo { position: static; aspect-ratio: 16 / 10; } }
+.checks { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 10px; }
+.checks li { position: relative; padding: 18px 20px 18px 60px; border-radius: var(--radius-s); background: var(--mist); }
+.checks li::before {
+  content: "✓"; position: absolute; left: 18px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--sun); color: var(--deep); font-weight: 800; font-size: 14px;
+}
+.checks h3 { font-size: 18px; letter-spacing: -.02em; margin-bottom: 2px; }
+.checks p { margin: 0; color: var(--ink-2); font-size: 15.5px; }
+.note { font-size: 15px; color: var(--muted); max-width: 60ch; }
+.steps-row { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 40px; }
+@media (max-width: 960px) { .steps-row { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .steps-row { grid-template-columns: 1fr; } }
+.faq-wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(28px, 6vw, 90px); align-items: start; }
+@media (max-width: 860px) { .faq-wrap { grid-template-columns: 1fr; } }
+.faq { display: grid; gap: 10px; }
+.faq details { border-radius: var(--radius-s); background: var(--mist); padding: 4px 22px; }
+.faq summary { cursor: pointer; list-style: none; padding: 16px 36px 16px 0; font-weight: 700; font-size: 17px; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 0; top: 12px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--blue); font-weight: 800; }
+.faq details[open] summary::after { content: "–"; background: var(--sun); color: var(--deep); }
+.faq details p { color: var(--ink-2); margin: 0 0 18px; }
+
+/* ---------- Secteurs ---------- */
+.zones { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 36px 0 18px; }
+@media (max-width: 760px) { .zones { grid-template-columns: 1fr; } }
+.zones > div { background: #fff; border-radius: var(--radius-s); padding: 24px; }
+.zones h3 { font-size: 19px; margin-bottom: 14px; color: var(--blue); }
+.zones ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.zones li { font-size: 14.5px; font-weight: 600; padding: 7px 14px; border-radius: 999px; background: var(--mist); }
+.other-title { font-size: 19px; margin: 40px 0 14px; }
+.other-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.other-links a { display: inline-block; text-decoration: none; font-weight: 700; padding: 11px 18px; border-radius: 999px; background: #fff; color: var(--blue); transition: background .2s, color .2s; }
+.other-links a:hover { background: var(--blue); color: #fff; }
+.block:not(.tint) .zones > div { background: var(--mist); }
+.block:not(.tint) .zones li { background: #fff; }
